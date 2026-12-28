@@ -15,3 +15,4 @@ PyCharm 里选 `.venv_rag` 解释器，右键运行 `问答.py`；本机 Ollama 
 
 “Day48 远端协作练习”
 
+12-28 网页这一笔
